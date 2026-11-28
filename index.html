@@ -1,23 +1,23 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="theme-color" content="#1e3a5f"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DokanSathi | দোকানসাথী</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}
 :root{--ink:#1b1340;--p:#ff3d81;--o:#ff8a00;--y:#ffd60a;--g:#00c48c;--b:#2d7bff;--v:#7b3fe4}
-body{font:500 17px 'Hind Siliguri',sans-serif;color:var(--ink);background:linear-gradient(120deg,#fff4e0,#ffe0f0,#e0f0ff,#e4ffe9,#fff4e0);background-size:400% 400%;animation:bg 16s ease infinite;overflow-x:hidden}
+body{font:500 17px 'Inter','Hind Siliguri',sans-serif;color:var(--ink);background:linear-gradient(120deg,#fff4e0,#ffe0f0,#e0f0ff,#e4ffe9,#fff4e0);background-size:400% 400%;animation:bg 16s ease infinite;overflow-x:hidden}
 @keyframes bg{50%{background-position:100% 50%}}
-h1,h2,h3,.f{font-family:'Hind Siliguri',sans-serif;font-weight:800;line-height:1.05}
+h1,h2,h3,.f{font-family:'Inter','Hind Siliguri',sans-serif;font-weight:800;line-height:1.05}
 h2{font-size:34px;margin:6px 0 10px}
 .blob{position:fixed;border-radius:50%;filter:blur(55px);opacity:.55;z-index:-1;animation:fl 9s ease-in-out infinite}
 @keyframes fl{50%{transform:translate(40px,-50px) scale(1.25)}}
 header{position:sticky;top:0;z-index:9;display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 4vw;background:#fffbf0;border-bottom:3px solid var(--ink)}
-.logo{display:flex;align-items:center;gap:8px;font:800 26px 'Hind Siliguri';margin-right:auto}
+.logo{display:flex;align-items:center;gap:8px;font:800 26px 'Inter','Hind Siliguri';margin-right:auto}
 .logo svg{width:44px;animation:wob 2.5s ease-in-out infinite}
 @keyframes wob{50%{transform:rotate(10deg) translateY(-3px)}}
 nav{display:flex;gap:8px;flex-wrap:wrap}
-button{font:800 16px 'Hind Siliguri';border:3px solid var(--ink);background:#fff;color:var(--ink);border-radius:999px;padding:6px 18px;cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:.15s}
+button{font:800 16px 'Inter','Hind Siliguri';border:3px solid var(--ink);background:#fff;color:var(--ink);border-radius:999px;padding:6px 18px;cursor:pointer;box-shadow:3px 3px 0 var(--ink);transition:.15s}
 button:hover{transform:translate(-2px,-2px) rotate(-1.5deg);box-shadow:5px 5px 0 var(--ink)}
 button:active{transform:translate(3px,3px);box-shadow:0 0 0}
 button:focus-visible,input:focus-visible{outline:4px solid var(--b);outline-offset:2px}
@@ -33,7 +33,7 @@ section{display:none}section.on{display:block;animation:in .5s cubic-bezier(.2,1
 .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center;min-height:430px}
 .hero h1{font-size:clamp(54px,9vw,112px);background:linear-gradient(90deg,var(--p),var(--o),var(--y),var(--g),var(--b),var(--v),var(--p));background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gr 5s linear infinite;padding-bottom:8px}
 @keyframes gr{to{background-position:300% 0}}
-.ty{font:800 clamp(22px,3.4vw,34px) 'Hind Siliguri';min-height:44px}.ty:after{content:'|';animation:bl .7s steps(1) infinite}
+.ty{font:800 clamp(22px,3.4vw,34px) 'Inter','Hind Siliguri';min-height:44px}.ty:after{content:'|';animation:bl .7s steps(1) infinite}
 @keyframes bl{50%{opacity:0}}
 .stage{position:relative;height:380px;display:grid;place-items:center}
 .rah{width:250px;animation:bob 2s ease-in-out infinite;cursor:pointer;z-index:2}
@@ -44,32 +44,32 @@ section{display:none}section.on{display:block;animation:in .5s cubic-bezier(.2,1
 .orb span{position:absolute;font-size:44px}
 @keyframes sp{to{transform:rotate(360deg)}}
 .mq{overflow:hidden;border:3px solid var(--ink);border-radius:999px;background:var(--y);margin:10px 0;box-shadow:5px 5px 0 var(--ink)}
-.mq div{display:flex;width:max-content;animation:mq 20s linear infinite;font:800 22px 'Hind Siliguri';padding:6px 0}
+.mq div{display:flex;width:max-content;animation:mq 20s linear infinite;font:800 22px 'Inter','Hind Siliguri';padding:6px 0}
 .mq span{padding:0 26px}@keyframes mq{to{transform:translateX(-50%)}}
-.big{font:800 50px 'Hind Siliguri';line-height:1}
-.ch{display:inline-block;padding:1px 12px;border:2px solid var(--ink);border-radius:99px;font:800 14px 'Hind Siliguri';margin:0 2px}
+.big{font:800 50px 'Inter','Hind Siliguri';line-height:1}
+.ch{display:inline-block;padding:1px 12px;border:2px solid var(--ink);border-radius:99px;font:800 14px 'Inter','Hind Siliguri';margin:0 2px}
 .bar{height:15px;border:2px solid var(--ink);border-radius:9px;background:#eee;overflow:hidden;margin:6px 0 2px}
 .bar i{display:block;height:100%;width:0;transition:width 1.1s cubic-bezier(.2,1.2,.4,1)}
 .it{display:flex;gap:14px;align-items:center;animation:pop .5s backwards cubic-bezier(.2,1.5,.4,1)}
 @keyframes pop{from{opacity:0;transform:scale(.6) rotate(-6deg)}}
 .em{font-size:42px;display:inline-block;animation:bn 2.4s ease-in-out infinite}
 @keyframes bn{50%{transform:translateY(-6px) rotate(8deg)}}
-.al{padding:9px 12px;border:2px solid var(--ink);border-radius:14px;margin:8px 0;background:#fff3c4;animation:sl .6s backwards cubic-bezier(.2,1.3,.4,1)}
-.al:nth-child(2n){background:#ffd9e8}.al:nth-child(3n){background:#d6f5ff}
+.al{padding:9px 12px;border:2px solid var(--ink);border-radius:14px;margin:8px 0;background:#fff;animation:sl .6s backwards cubic-bezier(.2,1.3,.4,1)}
+.al:nth-child(2n){background:#fff}.al:nth-child(3n){background:#fff}
 @keyframes sl{from{opacity:0;transform:translateX(-60px)}}
 #ch{display:flex;gap:10px;align-items:flex-end;height:200px;padding-top:26px;border-bottom:3px solid var(--ink)}
 .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}
 .bb{width:100%;height:0;border:3px solid var(--ink);border-bottom:0;border-radius:10px 10px 0 0;transition:height 1.1s cubic-bezier(.2,1.4,.4,1);position:relative}
-.bb b{position:absolute;top:-26px;left:0;right:0;text-align:center;font:800 15px 'Hind Siliguri'}
+.bb b{position:absolute;top:-26px;left:0;right:0;text-align:center;font:800 15px 'Inter','Hind Siliguri'}
 .fc{background:repeating-linear-gradient(45deg,var(--y) 0 8px,#fff 8px 16px);animation:pu 1.4s infinite}
 @keyframes pu{50%{filter:brightness(1.15);transform:scale(1.04)}}
 .sc{height:170px;border:3px dashed var(--ink);border-radius:16px;position:relative;overflow:hidden;display:grid;place-items:center;text-align:center;margin:12px 0;background:#f4f0ff}
 .sc.bar_{background:repeating-linear-gradient(90deg,#fff 0 4px,#ddd 4px 6px,#fff 6px 12px,#bbb 12px 13px)}
 .ls{position:absolute;left:0;right:0;height:5px;background:red;box-shadow:0 0 16px 4px red;animation:ls 1s ease-in-out infinite alternate}
 @keyframes ls{from{top:0}to{top:96%}}
-.bx{position:absolute;border:3px solid var(--g);border-radius:8px;font:800 13px 'Hind Siliguri';background:rgba(0,196,140,.2);animation:pop .5s backwards}
+.bx{position:absolute;border:3px solid var(--g);border-radius:8px;font:800 13px 'Inter','Hind Siliguri';background:rgba(0,196,140,.2);animation:pop .5s backwards}
 .tl{display:flex;gap:6px;margin-top:12px}
-.tl i{flex:1;font-style:normal;text-align:center;padding:5px;border:2px solid var(--ink);border-radius:10px;background:#eee;font:800 13px 'Hind Siliguri';transition:.4s}
+.tl i{flex:1;font-style:normal;text-align:center;padding:5px;border:2px solid var(--ink);border-radius:10px;background:#eee;font:800 13px 'Inter','Hind Siliguri';transition:.4s}
 .tl i.on{background:var(--g);transform:scale(1.07) rotate(-2deg)}
 .stp{display:inline-flex;align-items:center;gap:6px}.stp button{padding:0 11px;box-shadow:2px 2px 0 var(--ink)}
 .hm{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
@@ -77,7 +77,7 @@ section{display:none}section.on{display:block;animation:in .5s cubic-bezier(.2,1
 .pl{position:fixed;left:-80px;top:55%;font-size:70px;z-index:20;pointer-events:none}
 .pl.fly{animation:fly 1.8s ease-in forwards}
 @keyframes fly{to{left:110vw;top:5%;transform:rotate(-20deg) scale(.6)}}
-#t{position:fixed;bottom:-90px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 26px;border-radius:999px;font:800 18px 'Hind Siliguri';z-index:30;transition:.5s cubic-bezier(.2,1.6,.4,1);border:3px solid var(--y)}
+#t{position:fixed;bottom:-90px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 26px;border-radius:999px;font:800 18px 'Inter','Hind Siliguri';z-index:30;transition:.5s cubic-bezier(.2,1.6,.4,1);border:3px solid var(--y)}
 #t.on{bottom:28px}
 #cf{position:fixed;inset:0;pointer-events:none;z-index:25}
 input[type=range]{width:100%;accent-color:var(--p)}input[type=date]{font:inherit;padding:4px 8px;border:2px solid var(--ink);border-radius:10px}
@@ -113,7 +113,7 @@ header{justify-content:space-between;flex-wrap:nowrap;background:rgba(255,255,25
 .md{position:fixed;inset:0;background:rgba(20,20,50,.4);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;z-index:50;padding:16px}.md.on{opacity:1;pointer-events:auto}
 .mb{width:min(440px,100%);position:relative;transform:scale(.9) translateY(20px);transition:.3s cubic-bezier(.2,1.4,.4,1)}.md.on .mb{transform:none}.x{position:absolute;top:10px;right:10px;padding:2px 10px}
 @media(max-width:980px){#nv,#lg{display:none}.hb{display:flex}.bt{display:flex}main{padding-bottom:96px}#t.on{bottom:86px}}
-:root{--ink:#1c2333;--p:#d64545;--o:#d9822b;--y:#e8b931;--g:#2f9e6e;--b:#2b6cb0;--v:#1f6f5b}
+:root{--ink:#1c2333;--p:#d64545;--o:#d9822b;--y:#e8b931;--g:#2f9e6e;--b:#2b6cb0;--v:#1e3a5f}
 .pl,.fl{display:none}.lm{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--v);color:#fff}.logo{gap:10px}
 .hero{padding-bottom:36px}.stage{display:block;position:relative;height:auto;min-height:340px;margin-bottom:34px}
 .shp{display:block;position:relative;height:340px;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#e4eae7,#c9d3ce);cursor:pointer;box-shadow:0 14px 34px rgba(20,35,60,.18);border:1px solid #d2d8dc;animation:in .7s}
@@ -126,9 +126,26 @@ header{justify-content:space-between;flex-wrap:nowrap;background:rgba(255,255,25
 .ed{font-size:26px;border:0;border-bottom:2px dashed #cfd5dc;border-radius:0;padding:0;background:none;width:100%}.ed2{display:block;border:0;border-bottom:1px dashed #cfd5dc;border-radius:0;padding:0;background:none;color:#5b6080;margin:4px 0 8px}
 .pi{display:inline-grid;place-items:center;border-radius:12px;color:#3b4a45;flex:none}.pim{object-fit:cover;border-radius:12px;flex:none;display:block}.pt{padding:0;background:none;font-size:inherit;text-align:initial}
 .rw{display:inline-flex;gap:8px;align-items:center}.av{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--v);color:#fff;font-size:13px;margin-right:6px}
-.mono{width:48px;height:48px;border-radius:12px;color:#fff;display:grid;place-items:center;font:700 24px 'Hind Siliguri';margin-bottom:6px}.ico{color:var(--v)}
+.mono{width:48px;height:48px;border-radius:12px;color:#fff;display:grid;place-items:center;font:700 24px 'Inter','Hind Siliguri';margin-bottom:6px}.ico{color:var(--v)}
 .al .pi,.al .pim,.it .pi,.it .pim{vertical-align:middle}
 .dn{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.93);padding:3px 12px;border-radius:99px;font-size:12px;font-weight:600;color:#1c2333}
+:root{--ink:#111827;--p:#b91c1c;--o:#b45309;--y:#e5e7eb;--g:#15803d;--b:#1e3a5f;--v:#1e3a5f}
+body{font:400 15px/1.55 'Inter','Hind Siliguri',sans-serif;background:#f5f6f8;color:var(--ink);-webkit-font-smoothing:antialiased}
+h1,h2,h3,.f{font-weight:600;letter-spacing:-.015em}h2{font-size:24px}h3{font-size:17px}.hero h1{font-size:clamp(38px,6vw,62px);font-weight:700;letter-spacing:-.03em}.big{font-weight:700;font-size:38px;letter-spacing:-.02em}
+small{color:#6b7280;opacity:1}p{color:#374151}
+.c{border-radius:12px;border:1px solid #e5e7eb;box-shadow:0 1px 2px rgba(16,24,40,.05)}.c:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(16,24,40,.08)}
+button{font:600 14px 'Inter','Hind Siliguri',sans-serif;border-radius:8px;padding:7px 14px;background:#fff;color:var(--ink)}
+button.p,button.g,button.v,button.o{background:var(--v);color:#fff}button.y{background:#eef1f5;color:var(--ink)}
+.chs button{background:#fff;color:#374151}.chs button.on{background:var(--ink);color:#fff}.bt2{font-weight:600;font-size:14px;border-radius:8px}
+.ch{border:0;padding:2px 10px;font:600 12px 'Inter','Hind Siliguri',sans-serif;background:#eef1f5;color:#374151}.ch.p{background:#fee2e2;color:#991b1b}.ch.g{background:#dcfce7;color:#166534}.ch.o{background:#fef3c7;color:#92400e}.ch.y{background:#eef1f5}
+.al,.al:nth-child(n){background:#f8fafc;border:1px solid #e5e7eb;border-radius:10px}.bar{height:10px;background:#e5e7eb;border:0}.tl i{border:1px solid #e5e7eb;font:600 12px 'Inter','Hind Siliguri',sans-serif;background:#f1f5f9}.tl i.on{background:#dcfce7;color:#166534;transform:none}
+.bb{border:0;border-radius:6px 6px 0 0;opacity:.92}.bb b{font:600 12px 'Inter'}.bb u{background:var(--g);border-top:0}.fc{background:repeating-linear-gradient(45deg,#cbd5e1 0 8px,#fff 8px 16px);animation:none}#ch,.chart{border-bottom:1px solid #cbd5e1}
+.sc{background:#f1f5f9;border:2px dashed #cbd5e1}.bub{border:1px solid #e5e7eb}.bub.me{background:var(--v);color:#fff;border-color:var(--v)}input[type=range]{accent-color:var(--v)}
+input,select,input[type=date]{border:1px solid #d1d5db;border-radius:8px;font:400 14px 'Inter','Hind Siliguri',sans-serif}
+#t{border:0;border-radius:10px;font:500 14px 'Inter','Hind Siliguri',sans-serif;box-shadow:0 8px 24px rgba(16,24,40,.25)}
+header{background:rgba(255,255,255,.92)}.logo{font:700 20px 'Inter','Hind Siliguri';letter-spacing:-.02em}.nl{font-weight:500;font-size:14px}.nl.on{background:#eef2f7;color:var(--v)}
+.shp{box-shadow:0 10px 28px rgba(16,24,40,.14)}#dsh svg{filter:saturate(.72) contrast(1.03)}.dn{font-weight:500}
+.hm i{animation:none;border:0}.pi{color:#475569}.mono{font:700 22px 'Inter'}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.stage{height:300px}.rah{width:190px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important}}
 </style></head><body>
@@ -158,7 +175,7 @@ header{justify-content:space-between;flex-wrap:nowrap;background:rgba(255,255,25
 
 <section id="shop">
 <h2 data-b="আমার দোকান">Rahim Store dashboard</h2>
-<div class="grid"><div class="c"><small>Items</small><div class="big n" id="s1" data-v="6">0</div></div><div class="c" style="background:#ffd9e8"><small>Running low</small><div class="big n" id="s2" data-v="2">0</div></div><div class="c" style="background:#ffe9c4"><small>Expiring soon</small><div class="big n" id="s3" data-v="2">0</div></div><div class="c" style="background:#d9ffee"><small>Saved this month</small><div class="big n" data-v="4850" data-p="৳">0</div></div></div>
+<div class="grid"><div class="c"><small>Items</small><div class="big n" id="s1" data-v="6">0</div></div><div class="c" style="background:#fff"><small>Running low</small><div class="big n" id="s2" data-v="2">0</div></div><div class="c" style="background:#fff"><small>Expiring soon</small><div class="big n" id="s3" data-v="2">0</div></div><div class="c" style="background:#fff"><small>Saved this month</small><div class="big n" data-v="4850" data-p="৳">0</div></div></div>
 <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
 <div class="c"><h3 data-b="আজকের সতর্কতা">Smart alerts</h3><div id="al"></div></div>
 <div class="c"><h3 data-b="আগামী চাহিদা">Demand forecast</h3><small>Sample data: units sold per day</small><div id="ch"></div></div></div>
@@ -174,18 +191,18 @@ header{justify-content:space-between;flex-wrap:nowrap;background:rgba(255,255,25
 
 <section id="dist">
 <h2 data-b="ডিস্ট্রিবিউটর ড্যাশবোর্ড">Distributor dashboard</h2>
-<div class="grid"><div class="c" style="background:#d6f5ff"><small>Orders today</small><div class="big n" data-v="38">0</div></div><div class="c" style="background:#e9dcff"><small>Connected shops</small><div class="big n" data-v="214">0</div></div><div class="c" style="background:#d9ffee"><small>Sales via app</small><div class="big n" data-v="186400" data-p="৳">0</div></div></div>
+<div class="grid"><div class="c" style="background:#fff"><small>Orders today</small><div class="big n" data-v="38">0</div></div><div class="c" style="background:#fff"><small>Connected shops</small><div class="big n" data-v="214">0</div></div><div class="c" style="background:#fff"><small>Sales via app</small><div class="big n" data-v="186400" data-p="৳">0</div></div></div>
 <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
 <div class="c"><h3 data-b="আসা অর্ডার">Incoming orders</h3><div id="od"></div></div>
 <div class="c"><h3 data-b="চাহিদা ম্যাপ">Demand heatmap</h3><small>Shops × days (sample)</small><div class="hm" id="hm" style="margin-top:8px"></div></div></div>
-<div class="c" style="background:#fff3c4"><h3> <span data-b="মেয়াদ কাছাকাছি স্টক">Near-expiry clearance</span></h3><p>Milk Powder 500g · 240 units · expires in 12 days</p>
+<div class="c" style="background:#fff"><h3> <span data-b="মেয়াদ কাছাকাছি স্টক">Near-expiry clearance</span></h3><p>Milk Powder 500g · 240 units · expires in 12 days</p>
 <p class="f" style="font-size:24px;margin:8px 0">Discount: <span id="dv">20</span>% · est. recovery <span id="rc"></span></p><input type="range" id="dr" min="5" max="50" value="20">
 <button class="p" id="pu" style="margin-top:10px" data-b="অফার পাঠান">Push offer to shops</button></div></section>
 <section id="prod"><h2 data-b="সব পণ্য">All products</h2><small>Sample catalog: company names are for demo only, not affiliated or endorsed.</small>
 <div class="tb"><input id="qs" placeholder="Search products..."><select id="so2"><option value="n">Name</option><option value="pa">Price: low to high</option><option value="pd">Price: high to low</option><option value="s">In my shop first</option></select><label><input type="checkbox" id="io"> In my shop</label><button id="rl2" class="p">Reorder low stock</button></div>
 <div class="chs" id="cc"></div><div class="chs" id="cm"></div><small id="pn2"></small><div class="grid pg" id="pg"></div></section>
 <section id="sales"><h2 data-b="আজকের হিসাব">Daily sales, profit &amp; baki</h2>
-<div class="grid"><div class="c" style="background:#d9ffee"><small>Sales today</small><div class="big n" id="k1" data-v="2150" data-p="৳">0</div></div><div class="c" style="background:#e9dcff"><small>Profit today</small><div class="big n" id="k2" data-v="380" data-p="৳">0</div></div><div class="c" style="background:#ffd9e8"><small>Total baki (due)</small><div class="big n" id="k3" data-v="2570" data-p="৳">0</div></div></div>
+<div class="grid"><div class="c" style="background:#fff"><small>Sales today</small><div class="big n" id="k1" data-v="2150" data-p="৳">0</div></div><div class="c" style="background:#fff"><small>Profit today</small><div class="big n" id="k2" data-v="380" data-p="৳">0</div></div><div class="c" style="background:#fff"><small>Total baki (due)</small><div class="big n" id="k3" data-v="2570" data-p="৳">0</div></div></div>
 <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
 <div class="c"><h3>Last 7 days</h3><small>Sample data: sales (color) with profit (green)</small><div class="chart" id="wk"></div></div>
 <div class="c"><h3 data-b="বিক্রি লিখুন">Record a sale</h3><div class="fm"><select id="sp"></select><input type="number" id="sq" value="1" min="1"><select id="sc"></select></div><button class="g" id="sr">Record sale</button></div></div>
@@ -204,17 +221,17 @@ header{justify-content:space-between;flex-wrap:nowrap;background:rgba(255,255,25
 <div class="pl" id="pl"></div><div id="t"></div><canvas id="cf"></canvas>
 
 <script>
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],C=['#ff3d81','#ff8a00','#ffd60a','#00c48c','#2d7bff','#7b3fe4'],tk=n=>'৳'+n.toLocaleString();
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],C=Array(6).fill('#1e3a5f'),tk=n=>'৳'+n.toLocaleString();
 let bn=0,F='all',R=[],cur=null,pi=0;
 const IP={home:'<path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>',dash:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',bag:'<path d="M5 7h14l-1 13H6zM9 7a3 3 0 0 1 6 0"/>',cash:'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/>',truck:'<path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>',store:'<path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/>',box:'<path d="M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/>',drink:'<path d="M7 3h10l-1 18H8zM7.5 9h9"/>',snack:'<path d="M4 8c3-3 13-3 16 0v8c-3 3-13 3-16 0zM4 12c3 2 13 2 16 0"/>',sweet:'<circle cx="12" cy="12" r="4"/><path d="M8 12L3 8v8zM16 12l5-4v8z"/>',staple:'<path d="M12 22V8M12 8c-3 0-4-2-4-4 3 0 4 2 4 4zM12 8c3 0 4-2 4-4-3 0-4 2-4 4zM12 14c-3 0-4-2-4-4 3 0 4 2 4 4zM12 14c3 0 4-2 4-4-3 0-4 2-4 4z"/>',spice:'<path d="M12 2c4 4 6 7 6 11a6 6 0 0 1-12 0c0-4 2-7 6-11z"/>',dairy:'<path d="M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12z"/>',cart:'<circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l3 12h11l2-8H6"/>',cam:'<path d="M3 8h4l2-3h6l2 3h4v12H3z"/><circle cx="12" cy="13" r="4"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',scan:'<path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4M3 12h18"/>',bell:'<path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/>'};
 const ic=(k,s=20)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle">${IP[k]||IP.box}</svg>`;
-function dflt(){let z=7;const r=()=>(z=(z*9301+49297)%233280)/233280,P=['#d64545','#e8b931','#2f9e6e','#2b6cb0','#d9822b','#f4f1ea','#8e5bd0'];
+function dflt(){let z=7;const r=()=>(z=(z*9301+49297)%233280)/233280,P=['#b45353','#c9a24a','#4f8a6b','#4a6f9c','#b8793f','#ece8df','#7a6a9a'];
 let o='<svg viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9d6ef"/><stop offset="1" stop-color="#eef8fc"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ecdcbc"/><stop offset="1" stop-color="#d4bb90"/></linearGradient><linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a4a3c"/><stop offset="1" stop-color="#2a221d"/></linearGradient><linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b47c50"/><stop offset="1" stop-color="#7a5232"/></linearGradient><radialGradient id="vg" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></radialGradient><pattern id="tin" width="14" height="10" patternUnits="userSpaceOnUse"><rect width="14" height="10" fill="#8f9ba5"/><rect width="7" height="10" fill="#a7b2bb"/></pattern></defs><rect width="800" height="520" fill="url(#g1)"/><ellipse cx="90" cy="120" rx="110" ry="60" fill="#7fae7a"/><ellipse cx="730" cy="130" rx="120" ry="70" fill="#6e9f6c"/><rect y="430" width="800" height="90" fill="#8d938e"/><rect y="425" width="800" height="26" fill="#cbc7bb"/><rect x="50" y="90" width="700" height="345" fill="url(#g2)"/>';
 for(let y=112;y<430;y+=22)o+=`<line x1="50" x2="750" y1="${y}" y2="${y}" stroke="#000" opacity=".06"/>`;
-o+='<rect x="30" y="64" width="740" height="40" fill="url(#tin)"/><rect x="30" y="100" width="740" height="6" fill="#000" opacity=".18"/><rect x="230" y="116" width="340" height="62" rx="8" fill="#1f6f5b" stroke="#fff" stroke-width="4"/><text id="sgn" x="400" y="159" text-anchor="middle" font-family="Hind Siliguri,Arial" font-weight="700" font-size="34" fill="#fff">RAHIM STORE</text><rect x="600" y="126" width="110" height="44" rx="6" fill="#f4f1ea"/><text x="655" y="145" text-anchor="middle" font-family="Arial" font-weight="700" font-size="14" fill="#1f6f5b">OPEN</text><text x="655" y="162" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">7 AM - 11 PM</text><rect x="120" y="232" width="560" height="200" fill="url(#g3)"/>';
+o+='<rect x="30" y="64" width="740" height="40" fill="url(#tin)"/><rect x="30" y="100" width="740" height="6" fill="#000" opacity=".18"/><rect x="230" y="116" width="340" height="62" rx="8" fill="#1e3a5f" stroke="#fff" stroke-width="4"/><text id="sgn" x="400" y="159" text-anchor="middle" font-family="Hind Siliguri,Arial" font-weight="700" font-size="34" fill="#fff">RAHIM STORE</text><rect x="600" y="126" width="110" height="44" rx="6" fill="#f4f1ea"/><text x="655" y="145" text-anchor="middle" font-family="Arial" font-weight="700" font-size="14" fill="#1e3a5f">OPEN</text><text x="655" y="162" text-anchor="middle" font-family="Arial" font-size="12" fill="#444">7 AM - 11 PM</text><rect x="120" y="232" width="560" height="200" fill="url(#g3)"/>';
 for(let k=0;k<3;k++){const y=290+k*52;let x=130;while(x<660){const w=16+r()*20|0,h=22+r()*20|0;o+=`<rect x="${x}" y="${y-h}" width="${w}" height="${h}" rx="2" fill="${P[r()*7|0]}"/><rect x="${x+3}" y="${y-h+5}" width="${w-6}" height="6" fill="#fff" opacity=".7"/>`;x+=w+4}o+=`<rect x="120" y="${y}" width="560" height="6" fill="#8a5a36"/>`}
 o+='<rect x="100" y="396" width="600" height="46" fill="url(#g4)"/><rect x="100" y="396" width="600" height="8" fill="#d8a574"/><rect x="160" y="360" width="34" height="36" rx="5" fill="#f4f1ea" opacity=".92"/><rect x="164" y="354" width="26" height="8" fill="#d64545"/><rect x="205" y="368" width="30" height="28" rx="5" fill="#e8b931" opacity=".95"/><rect x="560" y="372" width="60" height="24" rx="4" fill="#2b6cb0"/><rect x="570" y="360" width="40" height="12" rx="3" fill="#9fb4c8"/>';
-for(let i=0;i<12;i++){const x=100+i*50,c=i%2?'#f4f1ea':'#1f6f5b';o+=`<rect x="${x}" y="186" width="50" height="40" fill="${c}"/><path d="M${x} 226a25 25 0 0 0 50 0z" fill="${c}"/>`}
+for(let i=0;i<12;i++){const x=100+i*50,c=i%2?'#f4f1ea':'#1e3a5f';o+=`<rect x="${x}" y="186" width="50" height="40" fill="${c}"/><path d="M${x} 226a25 25 0 0 0 50 0z" fill="${c}"/>`}
 o+='<rect x="100" y="252" width="600" height="14" fill="#000" opacity=".14"/>';
 for(let i=0;i<14;i++){const x=118+i*40;o+=`<line x1="${x+10}" x2="${x+10}" y1="250" y2="268" stroke="#555"/><rect x="${x}" y="268" width="20" height="28" rx="2" fill="${P[i%7]}"/><rect x="${x+3}" y="273" width="14" height="6" fill="#fff" opacity=".75"/>`}
 o+='<rect x="716" y="392" width="26" height="32" fill="#b5653a"/><ellipse cx="729" cy="380" rx="26" ry="22" fill="#4e9a55"/><ellipse cx="716" cy="368" rx="14" ry="18" fill="#5fb067"/><rect width="800" height="520" fill="url(#vg)"/></svg>';return o}
@@ -259,18 +276,18 @@ else{b.className='sc';b.innerHTML='<span style="display:flex;gap:5%;width:100%;j
 setTimeout(()=>{cur={...PR[pi++%3]};b.className='sc';b.innerHTML=pim(cur.n,76);$('#rs').innerHTML=`<div class="al"><b>Found: ${cur.n}</b><br>Expiry date: <input type="date" id="ed"> <button class="g" onclick="addI()">Add to stock</button></div>`},t?1800:2300)}
 function addI(){const v=$('#ed').value;if(v)cur.d=Math.max(1,Math.round((new Date(v)-Date.now())/864e5));ST.push(cur);rs();$('#rs').innerHTML='';boom();toast('Added '+cur.n+' ');count()}
 $('#b1').onclick=()=>scan(1);$('#b2').onclick=()=>scan(0);
-let OD=[{s:'Karim Mudi Dokan',i:'Rice ×20, Salt ×10',a:10800,st:0},{s:'Sathi Grocery',i:'Tea ×15',a:1800,st:2},{s:'Nur Store',i:'Noodles ×40',a:800,st:1}];const SN=['New','Accepted','On the way','Delivered'],SC=['var(--b)','var(--o)','var(--v)','var(--g)'];
+let OD=[{s:'Karim Mudi Dokan',i:'Rice ×20, Salt ×10',a:10800,st:0},{s:'Sathi Grocery',i:'Tea ×15',a:1800,st:2},{s:'Nur Store',i:'Noodles ×40',a:800,st:1}];const SN=['New','Accepted','On the way','Delivered'],SC=['#64748b','#2563eb','#b45309','#15803d'];
 function ro(){$('#od').innerHTML=OD.map((o,k)=>`<div class="al it"><div style="flex:1"><b>${o.s}</b><br><small>${o.i} · ${tk(o.a)}</small></div><span class="ch" style="background:${SC[o.st]};color:#fff">${SN[o.st]}</span>${o.st<3?`<button class="y" onclick="nx(${k})">Next</button>`:''}</div>`).join('')}
 function nx(k){OD[k].st++;ro();if(OD[k].st==3){boom();toast('Delivered! ')}}
 function send(){const p=$('#pl');p.classList.remove('fly');void p.offsetWidth;p.classList.add('fly');boom();toast('Order sent to distributor ');OD.unshift({s:'Rahim Store',i:R.map(x=>x.i.n.split(' ')[0]+' ×'+x.q).join(', ')||'Items',a:+$('#tt').textContent.replace(/\D/g,''),st:0});ro();$$('#tl i').forEach((e,k)=>{e.classList.remove('on');setTimeout(()=>e.classList.add('on'),k*1100+200)})}
 $('#sd').onclick=send;
-$('#hm').innerHTML=Array.from({length:28},(_,i)=>{const v=((i*37+11)%10)/10;return `<i title="Demand ${Math.round(v*100)}%" style="background:hsl(${55-v*55},100%,${62-v*14}%);animation-delay:${(i%7)*.2+Math.floor(i/7)*.15}s"></i>`}).join('');
+$('#hm').innerHTML=Array.from({length:28},(_,i)=>{const v=((i*37+11)%10)/10;return `<i title="Demand ${Math.round(v*100)}%" style="background:hsl(215,${30+v*30}%,${94-v*52}%);animation-delay:${(i%7)*.2+Math.floor(i/7)*.15}s"></i>`}).join('');
 function rc(){const d=+$('#dr').value;$('#dv').textContent=d;$('#rc').textContent=tk(Math.round(240*80*(1-d/100)*Math.min(1,.3+d/40)))}
 $('#dr').oninput=rc;rc();$('#pu').onclick=()=>{boom();toast('Offer pushed to 214 shops ')};
-const sp=i=>i.s||Math.round(i.p*1.15),MC={'PRAN':'var(--o)','Bombay Sweets':'var(--p)','Coca-Cola':'#e10600'};
+const sp=i=>i.s||Math.round(i.p*1.15),MC={'PRAN':'#1e3a5f','Bombay Sweets':'#4b6584','Coca-Cola':'#6b7a8f'};
 ST.push({e:'',n:'Coca-Cola 250ml',q:30,m:48,d:150,p:20,co:'Coca-Cola'},{e:'',n:'PRAN Frooto',q:12,m:36,d:25,p:15,co:'PRAN'});
 ST.forEach(i=>i.co=i.co||({'Milk Powder 500g':'PRAN','Salt 1kg':'PRAN','Noodles':'PRAN','Biscuits':'Bombay Sweets'})[i.n]||'Local');
-let CO=[{n:'PRAN',e:'',c:'#ff8a00',t:'Juice, snacks, spices',pr:[['Frooto 250ml',15],['Potato crackers',10],['Chilli powder 100g',45]]},{n:'Bombay Sweets',e:'',c:'#ff3d81',t:'Sweets and biscuits',pr:[['Biscuit pack',25],['Mixture 200g',55],['Chanachur 150g',40]]},{n:'Coca-Cola',e:'',c:'#e10600',t:'Soft drinks',pr:[['Coke 250ml',20],['Sprite 250ml',20],['Fanta 500ml',35]]}],Q={},MO=[],CH={},W=[[3200,560],[2800,480],[3500,640],[4100,720],[3900,700],[4600,820]],SL={s:2150,p:380},CU=[{n:'Karim bhai',d:850},{n:'Sumi apu',d:420},{n:'Jalal uncle',d:1300}];
+let CO=[{n:'PRAN',e:'',c:'#1e3a5f',t:'Juice, snacks, spices',pr:[['Frooto 250ml',15],['Potato crackers',10],['Chilli powder 100g',45]]},{n:'Bombay Sweets',e:'',c:'#4b6584',t:'Sweets and biscuits',pr:[['Biscuit pack',25],['Mixture 200g',55],['Chanachur 150g',40]]},{n:'Coca-Cola',e:'',c:'#6b7a8f',t:'Soft drinks',pr:[['Coke 250ml',20],['Sprite 250ml',20],['Fanta 500ml',35]]}],Q={},MO=[],CH={},W=[[3200,560],[2800,480],[3500,640],[4100,720],[3900,700],[4600,820]],SL={s:2150,p:380},CU=[{n:'Karim bhai',d:850},{n:'Sumi apu',d:420},{n:'Jalal uncle',d:1300}];
 function rp(){$('#pl2').innerHTML=ST.map((i,k)=>`<div class="al it" style="animation-delay:${k*40}ms"><span class="em">${pim(i.n,34)}</span><div style="flex:1"><b>${i.n}</b> <span class="ch" style="background:${MC[i.co]||'var(--y)'};color:${MC[i.co]?'#fff':'inherit'}">${i.co}</span><br><small>${i.q} in stock · cost ${tk(i.p)} · sell ${tk(sp(i))}</small></div><button onclick="ST.splice(${k},1);rs()">✖</button></div>`).join('');$('#pcnt').textContent=ST.length}
 function rso(){$('#sp').innerHTML=ST.map((i,k)=>`<option value="${k}">${i.e} ${i.n} · ${tk(sp(i))}</option>`).join('')}
 $('#ap').onclick=()=>{const n=$('#pn').value.trim();if(!n)return toast('Enter a product name');const q=+$('#pq').value||0,p=+$('#pcp').value||10;ST.push({cat:$('#pcat').value,n,co:$('#pco').value,q,m:Math.max(20,q*2),d:+$('#pd').value||180,p,s:+$('#pse').value||Math.round(p*1.15)});$('#pn').value='';const pf=$('#pph').files[0];if(pf)rdf(pf,500,u=>{PP[n]=u;svp();rs()});$('#pph').value='';rs();boom();toast('Added '+n+' to your shop ')};
@@ -287,12 +304,12 @@ function so(k){const a=tot(k);if(!a)return toast('Pick quantities first');const 
 function rch(k){$('#ch'+k).innerHTML=(CH[k]||[]).map(m=>`<div class="bub ${m.me?'me':''}">${m.t?'<span class="dt"><i></i><i></i><i></i></span>':m.m}</div>`).join('');$('#ch'+k).scrollTop=999}
 function cm(k){const e=$('#ci'+k),m=e.value.trim();if(!m)return;e.value='';CH[k]=CH[k]||[];CH[k].push({m,me:1});CH[k].push({t:1});rch(k);setTimeout(()=>{CH[k].pop();CH[k].push({m:['Received! Delivery tomorrow 10 AM ','Yes, in stock. Minimum 6 packs.','Price confirmed. Invoice coming.'][CH[k].length%3]});rch(k)},1300)}
 const CAT=[['PRAN Frooto','PRAN','',15,'Drinks'],['Coca-Cola 250ml','Coca-Cola','',20,'Drinks'],['Sprite 250ml','Coca-Cola','',20,'Drinks'],['Fanta 500ml','Coca-Cola','',35,'Drinks'],['Mineral Water 500ml','PRAN','',12,'Drinks'],['Potato Crackers','PRAN','',10,'Snacks'],['Chanachur 150g','Bombay Sweets','',40,'Snacks'],['Mixture 200g','Bombay Sweets','',55,'Snacks'],['Noodles','PRAN','',20,'Snacks'],['Biscuits','Bombay Sweets','',25,'Sweets'],['Cream Biscuit','PRAN','',30,'Sweets'],['Toffee Jar','Bombay Sweets','',90,'Sweets'],['Rasgulla Tin','Bombay Sweets','',120,'Sweets'],['Rice 5kg','Local','',520,'Staples'],['Soybean Oil 1L','Local','',190,'Staples'],['Salt 1kg','PRAN','',40,'Staples'],['Sugar 1kg','Local','',130,'Staples'],['Lentil (Dal) 1kg','Local','',140,'Staples'],['Tea 200g','Local','',120,'Staples'],['Chilli Powder 100g','PRAN','',45,'Spices'],['Turmeric 100g','PRAN','',38,'Spices'],['Cumin 50g','PRAN','',60,'Spices'],['Milk Powder 500g','PRAN','',380,'Dairy'],['Ghee 200g','PRAN','',260,'Dairy']];
-const PCOL={Drinks:'#dbeafe',Snacks:'#fef3c7',Sweets:'#fce7f3',Staples:'#dcfce7',Spices:'#ffedd5',Dairy:'#ede9fe'},inS=n=>ST.find(i=>i.n==n);let fc='All',fm='All';
+const PCOL={Drinks:'#e8eef6',Snacks:'#f1ede4',Sweets:'#f3e9ee',Staples:'#e9f0ea',Spices:'#f2ebe3',Dairy:'#ebe9f3'},inS=n=>ST.find(i=>i.n==n);let fc='All',fm='All';
 CO.forEach(c=>c.pr=CAT.filter(p=>p[1]==c.n).map(p=>[p[0],p[3]]));
 function chp(el,arr,cur,set){$(el).innerHTML=arr.map(a=>`<button class="${a==cur?'on':''}" data-v="${a}">${a}</button>`).join('');$$(el+' button').forEach(b=>b.onclick=()=>{set(b.dataset.v);chp(el,arr,b.dataset.v,set);rpg()})}
 function rpg(){const q=$('#qs').value.toLowerCase(),o=$('#so2').value;let L=CAT.map((p,x)=>[p,x]).filter(([p])=>(fc=='All'||p[4]==fc)&&(fm=='All'||p[1]==fm)&&p[0].toLowerCase().includes(q)&&(!$('#io').checked||inS(p[0])));
 L.sort((a,b)=>o=='pa'?a[0][3]-b[0][3]:o=='pd'?b[0][3]-a[0][3]:o=='s'?!!inS(b[0][0])-!!inS(a[0][0]):a[0][0].localeCompare(b[0][0]));$('#pn2').textContent=L.length+' of '+CAT.length+' products';
-$('#pg').innerHTML=L.map(([p,x],k)=>{const s=inS(p[0]);return `<div class="c pc" style="animation-delay:${k*25}ms"><div class="pt">${pim(p[0],104,1)}</div><b>${p[0]}</b><div><span class="ch" style="background:${MC[p[1]]||'#e5e7eb'};color:${MC[p[1]]?'#fff':'inherit'}">${p[1]}</span><span class="ch">${p[4]}</span></div><div class="f" style="font-size:20px">${tk(p[3])}<small> /unit</small></div>${s?`<span class="ch ${low(s)?'p':'g'}" style="color:#fff">In shop · ${s.q}</span>`:'<span class="ch">Not stocked</span>'}<div class="stp"><button onclick="pm(${x})">Details</button><button class="v" onclick="po(${x},6)">+6 Order</button></div></div>`}).join('')||'<p>No products match.</p>'}
+$('#pg').innerHTML=L.map(([p,x],k)=>{const s=inS(p[0]);return `<div class="c pc" style="animation-delay:${k*25}ms"><div class="pt">${pim(p[0],104,1)}</div><b>${p[0]}</b><div><span class="ch" style="background:${MC[p[1]]||'#e5e7eb'};color:${MC[p[1]]?'#fff':'inherit'}">${p[1]}</span><span class="ch">${p[4]}</span></div><div class="f" style="font-size:20px">${tk(p[3])}<small> /unit</small></div>${s?`<span class="ch ${low(s)?'p':'g'}">In shop · ${s.q}</span>`:'<span class="ch">Not stocked</span>'}<div class="stp"><button onclick="pm(${x})">Details</button><button class="v" onclick="po(${x},6)">+6 Order</button></div></div>`}).join('')||'<p>No products match.</p>'}
 function po(x,n){const p=CAT[x],k=CO.findIndex(c=>c.n==p[1]);if(k<0)return toast('Local item: order from your wholesaler');oq(k,CO[k].pr.findIndex(q=>q[0]==p[0]),n);toast(`+${n} ${p[0]} added to ${p[1]} order `)}
 const mc=()=>$('#md').classList.remove('on');$('#md').onclick=e=>e.target.id=='md'&&mc();
 function pm(x){const p=CAT[x],s=inS(p[0]),sl=Math.round(p[3]*1.15);$('#mbx').innerHTML=`<button class="x" onclick="mc()">✕</button><div class="pt">${pim(p[0],170,1)}</div><h2>${p[0]}</h2><p><span class="ch">${p[1]}</span><span class="ch">${p[4]}</span></p><div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:12px 0"><div><small>Cost</small><div class="f">${tk(p[3])}</div></div><div><small>Suggested sell</small><div class="f">${tk(sl)}</div></div><div><small>Profit/unit</small><div class="f" style="color:var(--g)">${tk(sl-p[3])}</div></div></div><p>${s?`In your shop: <b>${s.q}</b> units (${low(s)?'low, reorder soon':'healthy'})`:'Not in your shop yet.'}</p><div class="stp" style="flex-wrap:wrap;margin-top:8px"><label class="bt2">${ic('cam',16)} Photo<input type="file" accept="image/*" hidden onchange="pup(${x},this)"></label>${p[1]!='Local'?`<button class="v" onclick="po(${x},6);mc()">Order 6</button><button class="v" onclick="po(${x},12);mc()">Order 12</button>`:''}${s?'':`<button class="g" onclick="am(${x})">Add to my shop</button>`}</div>`;$('#md').classList.add('on')}
