@@ -11,6 +11,7 @@ Shopkeeper dashboard, alerts, forecast chart, scan simulation, restock orders, d
 
 ## Run
 Open `index.html` in a browser, or deploy the folder to Vercel / Netlify / GitHub Pages.
+Live Link : https://dokansathi-iota.vercel.app/
 
 ## AI and outside tools disclosure
 - Frontend code was written with help from an AI assistant (Claude by Anthropic).
